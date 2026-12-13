@@ -1,8 +1,8 @@
 # Rochak Agarwal
 
-Senior AI Product Manager & Builder in London. I take messy problems and turn them into shipped products.
+I'm a Senior AI Product Manager and independent builder in London. At Wipro, I work on conversational AI and Open Banking for a UK bank. I led the launch of Chat with Spend, a banking assistant used by more than 10 million people.
 
-At Wipro, I lead AI and Open Banking products for a UK bank, used by 10 million+ people. On my own, I build for problems I've seen up close. Each product below is a solo build, from idea to live product.
+Outside work, I build prototypes and demos. The Payer lets you decide when an AI shopping agent needs your approval to pay. Open Banking RAG shows you the sources behind an answer or tells you when they fall short.
 
 [Portfolio](https://www.rochakagarwal.com/?r=github) · [LinkedIn](https://www.linkedin.com/in/rochak-agarwal/) · [Résumé](https://www.rochakagarwal.com/Rochak%20Agarwal.pdf)
 
